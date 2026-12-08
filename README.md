@@ -38,6 +38,8 @@ bash 02_run_pipeline.sh all
 | `R/02_analysis.R` | Match scores to metadata, define clinical groups and time bins, fit study contrasts, and pool estimates. |
 | `R/03_figures.R` | Generate the main and supplementary figures, captions, panel map, and source-data tables. |
 
+To recreate Supplementary Figure 1, run `Rscript 03_supp_figure_1.R` from the repository root, or submit `sbatch 03_supp_figure_1.R` with R loaded. This standalone script runs PCA separately on the H1N1 DEE3 and H3N2 DEE2 expression matrices and saves `S1_Fig.tif` and `S1_Fig.png` in `output/figures/`.
+
 The R driver can also run individual stages:
 
 | Command | Required inputs | Result |
